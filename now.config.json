@@ -1,0 +1,15 @@
+{
+  "scope": "x_2263447_my_demo",
+  "scopeId": "f49d6de314d5fd8fed88658b2642800d",
+  "name": "My Demo App",
+  "metadataDir": "src/plugin-xmls",
+  "appOutputDir": "dist-metadata/app",
+  "packageSourceCodeOnInstance": true,
+  "staticContent": {
+    "assets": {
+      "./public/**": {
+        "publicPath": "[$config.aiux.basename]/public"
+      }
+    }
+  }
+}

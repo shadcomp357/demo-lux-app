@@ -1,0 +1,14 @@
+{
+  "name": "My Demo App",
+  "projectId": "x_2263447_my_demo_my_demo_app",
+  "basename": "my-demo-app",
+  "srcDir": "src/lux",
+  "landing": "/home",
+  "createAnalyticsApp": true,
+  "development": {
+    "token": ""
+  },
+  "build": {
+    "exclude": ["**/*.test.js", "**/test/**"]
+  }
+}
